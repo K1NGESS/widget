@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:background="@color/card_bg"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="10dp"
+    android:paddingVertical="8dp">
+
+    <LinearLayout
+        android:layout_width="68dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_lesson_number"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1 урок"
+            android:textColor="@color/primary"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_lesson_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="08:30–09:15"
+            android:textColor="@color/text_secondary"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/et_subject"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="6dp"
+        android:layout_weight="1"
+        android:background="@color/input_bg"
+        android:hint="Предмет"
+        android:imeOptions="actionNext"
+        android:inputType="textCapSentences"
+        android:maxLines="1"
+        android:paddingHorizontal="10dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="#5E6985"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/et_room"
+        android:layout_width="68dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="6dp"
+        android:background="@color/input_bg"
+        android:gravity="center"
+        android:hint="Каб."
+        android:imeOptions="actionDone"
+        android:inputType="text"
+        android:maxLines="1"
+        android:paddingHorizontal="6dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="#5E6985"
+        android:textSize="13sp" />
+
+    <ImageButton
+        android:id="@+id/btn_clear_lesson"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_marginStart="4dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Очистить"
+        android:src="@drawable/ic_delete" />
+</LinearLayout>

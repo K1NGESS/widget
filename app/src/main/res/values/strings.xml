@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Расписание</string>
+    <string name="app_subtitle">Уроки Пн–Сб и звонки для виджета</string>
+    <string name="widget_description">Расписание уроков и обратный отсчёт до звонка (4x2)</string>
+    <string name="tab_lessons">Уроки (Пн–Сб)</string>
+    <string name="tab_bells">Звонки</string>
+    <string name="save_and_update">Сохранить и обновить виджет</string>
+    <string name="add_widget_home">На экран</string>
+    <string name="clear_day">Очистить день</string>
+    <string name="add_bell_slot">+ Добавить урок</string>
+    <string name="lessons_hint">Оставьте предмет пустым, если в это время нет урока</string>
+    <string name="bells_hint">Нажмите на время начала или конца урока, чтобы изменить звонок</string>
+    <string name="empty_widget_text">Расписание не заполнено.\nНажмите, чтобы настроить</string>
+</resources>
