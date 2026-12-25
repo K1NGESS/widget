@@ -1,60 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:layout_marginTop="8dp"
-    android:background="@color/card_bg"
-    android:gravity="center_vertical"
-    android:orientation="horizontal"
-    android:paddingHorizontal="12dp"
-    android:paddingVertical="10dp">
-
-    <TextView
-        android:id="@+id/tv_bell_number"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_weight="1"
-        android:text="1 урок"
-        android:textColor="@color/text_primary"
-        android:textSize="14sp"
-        android:textStyle="bold" />
-
-    <TextView
-        android:id="@+id/btn_start_time"
-        android:layout_width="76dp"
-        android:layout_height="38dp"
-        android:background="@color/input_bg"
-        android:gravity="center"
-        android:text="08:30"
-        android:textColor="@color/primary"
-        android:textSize="15sp"
-        android:textStyle="bold" />
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:paddingHorizontal="8dp"
-        android:text="–"
-        android:textColor="@color/text_secondary"
-        android:textSize="14sp" />
-
-    <TextView
-        android:id="@+id/btn_end_time"
-        android:layout_width="76dp"
-        android:layout_height="38dp"
-        android:background="@color/input_bg"
-        android:gravity="center"
-        android:text="09:15"
-        android:textColor="@color/primary"
-        android:textSize="15sp"
-        android:textStyle="bold" />
-
-    <ImageButton
-        android:id="@+id/btn_delete_bell"
-        android:layout_width="34dp"
-        android:layout_height="34dp"
-        android:layout_marginStart="8dp"
-        android:background="?attr/selectableItemBackgroundBorderless"
-        android:contentDescription="Удалить звонок"
-        android:src="@drawable/ic_delete" />
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+    android:background="@drawable/bg_card" android:gravity="center_vertical" android:orientation="horizontal"
+    android:paddingHorizontal="12dp" android:paddingVertical="10dp">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/tv_bell_badge" android:layout_width="wrap_content" android:layout_height="26dp" android:background="@drawable/bg_bell_badge" android:clickable="true" android:focusable="true" android:gravity="center" android:minWidth="40dp" android:paddingHorizontal="10dp" android:text="РОВ" android:textColor="@color/primary_light" android:textSize="12sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tv_bell_meta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/text_secondary" android:textSize="11sp" />
+    </LinearLayout>
+    <TextView android:id="@+id/btn_start_time" android:layout_width="72dp" android:layout_height="38dp" android:background="@drawable/bg_time_chip" android:gravity="center" android:text="08:00" android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="6dp" android:text="–" android:textColor="@color/text_secondary" android:textSize="14sp" />
+    <TextView android:id="@+id/btn_end_time" android:layout_width="72dp" android:layout_height="38dp" android:background="@drawable/bg_time_chip" android:gravity="center" android:text="08:40" android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold" />
+    <ImageButton android:id="@+id/btn_delete_bell" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginStart="6dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Удалить" android:src="@drawable/ic_delete" />
 </LinearLayout>
